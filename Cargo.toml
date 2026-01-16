@@ -1,0 +1,12 @@
+[package]
+name = "lisp-rs"
+version = "0.1.0"
+edition = "2021"
+description = "A mini Lisp interpreter written in Rust"
+authors = ["forfd8960 <forfd8960@gmail.com>"]
+
+[dependencies]
+rustyline = { version = "14", features = ["derive"] }
+miette = { version = "7", features = ["fancy"] }
+thiserror = "2"
+home = "0.5"
